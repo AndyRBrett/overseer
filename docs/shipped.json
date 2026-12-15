@@ -24,26 +24,6 @@
       "url": "https://github.com/AndyRBrett/crypto-trading/issues/83"
     },
     {
-      "closed_at": "2026-11-09T15:23:42+00:00",
-      "created_at": "2026-11-09T14:10:22+00:00",
-      "delivered_by": "implementer",
-      "effort": "low",
-      "impact": "medium",
-      "kind": "enhancement",
-      "labels": [
-        "effort:low",
-        "enhancement",
-        "impact:medium",
-        "overseer:implementing"
-      ],
-      "number": 334,
-      "repo": "AndyRBrett/ufc-dashboard",
-      "state": "closed",
-      "status": "not_planned",
-      "title": "Prioritize re-scrape scheduling for stale events as fight date approaches",
-      "url": "https://github.com/AndyRBrett/ufc-dashboard/issues/334"
-    },
-    {
       "closed_at": "2026-11-09T15:23:05+00:00",
       "created_at": "2026-11-09T14:09:08+00:00",
       "delivered_by": "implementer",
@@ -1552,7 +1532,7 @@
     }
   ],
   "errors": {},
-  "generated": "2026-12-14T15:48:08Z",
+  "generated": "2026-12-15T12:47:38Z",
   "outcomes": {
     "by_repo": {
       "AndyRBrett/coachvision": {
@@ -1590,31 +1570,19 @@
         "settled": 19,
         "ship_rate": 0.737,
         "shipped": 14
-      },
-      "AndyRBrett/ufc-dashboard": {
-        "duplicate": 0,
-        "in_flight": 0,
-        "not_planned": 1,
-        "open": 0,
-        "proposed": 1,
-        "reject_rate": null,
-        "sample": "too small",
-        "settled": 1,
-        "ship_rate": null,
-        "shipped": 0
       }
     },
     "min_settled": 4,
     "overall": {
       "duplicate": 9,
       "in_flight": 0,
-      "not_planned": 8,
+      "not_planned": 7,
       "open": 11,
-      "proposed": 73,
-      "reject_rate": 0.274,
+      "proposed": 72,
+      "reject_rate": 0.262,
       "sample": "sufficient",
-      "settled": 62,
-      "ship_rate": 0.726,
+      "settled": 61,
+      "ship_rate": 0.738,
       "shipped": 45
     }
   },
@@ -1629,21 +1597,21 @@
     "failed_label": "overseer:implement-failed",
     "in_flight": [],
     "last_dispatch": {
-      "at": "2026-12-14T15:20:13Z",
+      "at": "2026-12-15T11:46:30Z",
       "conclusion": "success"
     },
     "next": [],
     "tier": "light"
   },
   "totals": {
-    "delivery_rate": 0.676,
+    "delivery_rate": 0.687,
     "duplicate": 9,
-    "duplicate_rate": 0.117,
+    "duplicate_rate": 0.118,
     "implementer_since": "2026-08-17T22:11:04+00:00",
     "in_flight": 0,
-    "not_planned": 11,
+    "not_planned": 10,
     "open": 11,
-    "proposed": 77,
+    "proposed": 76,
     "shipped": 46,
     "shipped_before_implementer": 25,
     "shipped_by_hand": 16,
