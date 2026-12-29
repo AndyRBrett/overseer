@@ -1532,7 +1532,7 @@
     }
   ],
   "errors": {},
-  "generated": "2026-12-28T22:39:15Z",
+  "generated": "2026-12-29T04:42:20Z",
   "outcomes": {
     "by_repo": {
       "AndyRBrett/coachvision": {
@@ -1597,7 +1597,7 @@
     "failed_label": "overseer:implement-failed",
     "in_flight": [],
     "last_dispatch": {
-      "at": "2026-12-28T17:05:52Z",
+      "at": "2026-12-29T02:14:43Z",
       "conclusion": "success"
     },
     "next": [],
